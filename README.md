@@ -63,12 +63,12 @@ gutenpwn-nse           # installs bundled Nmap NSE scripts
 ## Quick Start
 
 ```bash
-gpwn                                  # interactive guided menu
-gpwn 192.168.1.100 --scan             # passive reconnaissance & fingerprinting
-gpwn 192.168.1.100 pjl                # interactive PJL shell
-gpwn 192.168.1.100 --bruteforce --bf-vendor epson
-gpwn 192.168.1.100 --safe --auto-detect
-gpwn --discover-local                 # discover printers on the local network
+python gpwn.py                                  # interactive guided menu
+python gpwn.py 192.168.1.100 --scan             # passive reconnaissance & fingerprinting
+python gpwn.py 192.168.1.100 pjl                # interactive PJL shell
+python gpwn.py 192.168.1.100 --bruteforce --bf-vendor epson
+python gpwn.py 192.168.1.100 --safe --auto-detect
+python gpwn.py --discover-local                 # discover printers on the local network
 ```
 
 ### Common options
